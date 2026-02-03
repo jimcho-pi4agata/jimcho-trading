@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+venv/
+
+# Environment & Secrets
+.env
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+
+# Wallet files (NEVER commit)
+*wallet*.json
+*-wallet.json
+
+# State files
+*-state.json
+*-state-*.json
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc

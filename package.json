@@ -1,0 +1,29 @@
+{
+  "name": "jimcho-trading",
+  "version": "2.0.0",
+  "description": "⚡ Jimcho's Solana memecoin trading bot with risk management",
+  "main": "src/trader-v2.js",
+  "scripts": {
+    "start": "node src/trader-v2.js run",
+    "scan": "node src/trader-v2.js scan",
+    "report": "node src/trader-v2.js report",
+    "exits": "node src/trader-v2.js exits",
+    "v1": "node src/trader-v1.js run"
+  },
+  "keywords": [
+    "solana",
+    "trading",
+    "memecoin",
+    "defi",
+    "jupiter",
+    "dexscreener"
+  ],
+  "author": "Jimcho <jimcho-pi4agata@users.noreply.github.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@jup-ag/api": "^6.0.0",
+    "@solana/web3.js": "^1.87.0",
+    "axios": "^1.6.0",
+    "bs58": "^5.0.0"
+  }
+}
